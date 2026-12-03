@@ -110,3 +110,4 @@ Developed as a Python project for resistor identification and resistance calcula
 ## License
 
 No license has been specified yet.
+<img width="2992" height="1934" alt="Image 03-12-26 at 11 28 AM" src="https://github.com/user-attachments/assets/0349359e-a0ad-48f6-9a58-25ad6e32c40d" />
